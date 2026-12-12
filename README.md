@@ -14,12 +14,16 @@
 
 我先[和 GPT 聊了 3 轮](prompts/origin.md)，定下推门穿越的构思、无限子世界的结尾和声音设计。然后把[最终提示词](prompts/beyond-infinity.txt)一次发给 Codex，选的是 **GPT-6.3 Astra 持续模式**。中途没再补提示词，第一次交付就拿到了 45 秒 4K 成片、1080p 版、配乐和源码。界面显示这次任务用时 **7 小时 42 分 52 秒**。
 
+我用的是 **100 美元的 Pro 会员**。这次制作《无限之门》用掉了 **周额度的 5.29%**。[查看用量截图](images/weekly-usage.png)
+
 这里的「一版出」指我只提交了一次制作要求。任务里，Codex 和三个子 Agent 自行试渲、审看、试听、修改，再重新渲染。后来我另提了一次加水印的要求，画面内容沿用首版。
 
 [查看首次交付原图](images/first-delivery.png)
 
 <details>
 <summary>展开查看 Codex 制作留存</summary>
+
+![《无限之门》4K 短片制作任务占周额度的 5.29%](images/weekly-usage.png)
 
 ![Codex 首次交付《无限之门》的用时、片尾画面、交付文件与制作记录](images/first-delivery.png)
 
