@@ -4,6 +4,8 @@
 
 **45 秒 · 4K · 第一人称一镜到底**　｜　闯子勇闯AGI
 
+**[在 X 上看完整视频 · @zaizhi1112](https://x.com/zaizhi1112/status/2131717139270906227)**
+
 [下载 1080p 水印版（127 MB）](https://github.com/zaizhi-1112/GPT-6.3Astra-Test/releases/download/v1.0/Beyond-Infinity-Watermarked-1080p.mp4)　·　[下载 4K 水印版（548 MB）](https://github.com/zaizhi-1112/GPT-6.3Astra-Test/releases/download/v1.0/Beyond-Infinity-Watermarked-4K.mp4)　·　[复制完整提示词](prompts/beyond-infinity.txt)
 
 <a href="https://github.com/zaizhi-1112/GPT-6.3Astra-Test/releases/tag/v1.0"><img src="images/opening-door.gif" width="100%" alt="《无限之门》开场 10 秒，推开房门，云海之上的倒悬城市开始折叠。点击查看完整版"></a>
