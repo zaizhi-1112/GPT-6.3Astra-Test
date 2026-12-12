@@ -8,6 +8,21 @@
 
 [![《无限之门》第 14 秒，巨鲸游过海底遗迹。点击查看两个版本](images/beyond-infinity.jpg)](https://github.com/zaizhi-1112/GPT-6.3Astra-Test/releases/tag/v1.0)
 
+### 一版出 · 首次交付记录
+
+我把[最终提示词](prompts/beyond-infinity.txt)一次发给 Codex，选的是 **GPT-6.3 Astra 持续模式**。中途没再补提示词，第一次交付就拿到了 45 秒 4K 成片、1080p 版、配乐和源码。界面显示这次任务用时 **7 小时 42 分 52 秒**。
+
+这里的「一版出」指我只提交了一次制作要求。任务里，Codex 和三个子 Agent 自行试渲、审看、试听、修改，再重新渲染。后来我另提了一次加水印的要求，画面内容沿用首版。
+
+[查看首次交付原图](images/first-delivery.png)
+
+<details>
+<summary>展开查看 Codex 制作留存</summary>
+
+![Codex 首次交付《无限之门》的用时、片尾画面、交付文件与制作记录](images/first-delivery.png)
+
+</details>
+
 ### 这扇门是怎么来的
 
 我在微信群里看到群友分享了一段提示词。镜头先靠近电脑屏幕，穿进一个正在绘制的方块游戏，最后一直飞到星空里。从电脑前的房间到漫天星辰，镜头始终连在一起。
